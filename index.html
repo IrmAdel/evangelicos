@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EVANGÉLICOS — Comunidade Anglo-Luterana</title>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond&family=Inter:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(to bottom, #001f3f, #004080, #0066cc);
+      color: #f0f4ff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      background-color: rgba(0, 0, 0, 0.25);
+      padding: 1rem 0;
+      text-align: center;
+      z-index: 1000;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+    }
+
+    nav a {
+      color: #ffe680;
+      text-decoration: none;
+      margin: 0 1.5rem;
+      font-weight: 700;
+      font-size: 1rem;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #fffacd;
+    }
+
+    header {
+      text-align: center;
+      padding: 3rem 1rem 2rem;
+    }
+
+    header h1 {
+      font-family: 'EB Garamond', serif;
+      font-size: 3.5rem;
+      letter-spacing: 2px;
+      color: #FFD700;
+      margin: 0;
+      text-transform: uppercase;
+    }
+
+    header h2 {
+      font-size: 1.4rem;
+      font-weight: 400;
+      color: #fff8cc;
+      margin: 0.4rem 0;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      color: #d9eaff;
+      font-style: italic;
+      margin-top: 0.8rem;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    /* Cabeçalho da seção */
+    #posts-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.5rem;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    #posts-header h2 {
+      color: #ffd700;
+      font-family: 'EB Garamond', serif;
+      margin: 0;
+      font-size: 2rem;
+    }
+
+    #filters {
+      display: flex;
+      gap: 1rem;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    select, input[type="search"] {
+      padding: 0.4rem 0.8rem;
+      border-radius: 5px;
+      border: none;
+      font-weight: 600;
+      font-size: 1rem;
+    }
+
+    select {
+      background-color: #003366;
+      color: #ffe680;
+      cursor: pointer;
+    }
+
+    input[type="search"] {
+      min-width: 180px;
+      color: #003366;
+    }
+
+    article.post {
+      background: rgba(255 255 255 / 0.05);
+      padding: 1.5rem;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0 0 0 / 0.2);
+      margin-bottom: 1.5rem;
+    }
+
+    article.post h3 {
+      color: #ffd700;
+      font-family: 'EB Garamond', serif;
+      margin-top: 0;
+    }
+
+    article.post small {
+      color: #ffe680;
+      display: block;
+      margin-bottom: 0.8rem;
+    }
+
+    article.post p {
+      color: #e0ecff;
+      margin-top: 0;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2.4rem;
+      }
+
+      header h2 {
+        font-size: 1.1rem;
+      }
+
+      nav a {
+        margin: 0 1rem;
+        font-size: 0.9rem;
+      }
+
+      #posts-header h2 {
+        font-size: 1.6rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="#confissoes">Confissões</a>
+    <a href="#catecismo">Catecismo</a>
+    <a href="loc.html">LOC</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <header>
+    <h1>EVANGÉLICOS</h1>
+    <h2>Comunidade Anglo-Luterana</h2>
+    <p>"Lex orandi, lex credendi" — Oração e Doutrina em Harmonia</p>
+  </header>
+
+  <main id="inicio">
+    <div id="posts-header">
+      <h2>Postagens</h2>
+      <div id="filters">
+        <select id="filter-time" aria-label="Filtro de tempo">
+          <option value="all">Todos os tempos</option>
+          <option value="30days">Últimos 30 dias</option>
+          <option value="6months">Últimos 6 meses</option>
+          <option value="1year">Último ano</option>
+        </select>
+
+        <input
+          type="search"
+          id="search-input"
+          placeholder="Pesquisar artigos..."
+          aria-label="Pesquisar artigos"
+        />
+      </div>
+    </div>
+
+    <article class="post" data-date="2025-07-27">
+      <h3>Novo Estudo Sobre o Catecismo Luterano</h3>
+      <small>27 de julho de 2025</small>
+      <p>
+        Lançamos um novo ciclo de estudos aprofundados sobre o Catecismo de Lutero, aberto a todos os membros da comunidade.
+        Venha crescer na fé e no conhecimento bíblico conosco!
+      </p>
+    </article>
+
+    <article class="post" data-date="2025-07-15">
+      <h3>Confissões Luteranas Revisitadas</h3>
+      <small>15 de julho de 2025</small>
+      <p>
+        Revisamos os principais pontos do Livro de Concórdia para fortalecer a identidade doutrinária de nossa comunidade.
+        A participação nos encontros semanais é fundamental para o crescimento coletivo.
+      </p>
+    </article>
+
+    <article class="post" data-date="2025-07-05">
+      <h3>Celebração Litúrgica Especial</h3>
+      <small>05 de julho de 2025</small>
+      <p>
+        No próximo domingo, teremos uma liturgia especial em homenagem à Reforma Protestante,
+        incluindo cânticos tradicionais e sermão sobre a justificação pela fé.
+      </p>
+    </article>
+
+    <article class="post" data-date="2025-06-30">
+      <h3>Novo Horário para Estudo Bíblico</h3>
+      <small>30 de junho de 2025</small>
+      <p>
+        Informamos que os encontros de estudo bíblico passarão a acontecer às quartas-feiras, às 19h,
+        no salão principal da igreja. Todos são bem-vindos!
+      </p>
+    </article>
+  </main>
+
+  <script>
+    (() => {
+      const filterTime = document.getElementById('filter-time');
+      const searchInput = document.getElementById('search-input');
+      const posts = Array.from(document.querySelectorAll('article.post'));
+
+      // Função para calcular a diferença em dias entre hoje e a data do post
+      function daysSince(dateString) {
+        const today = new Date();
+        const postDate = new Date(dateString);
+        const diffTime = today - postDate;
+        return diffTime / (1000 * 60 * 60 * 24);
+      }
+
+      function filterPosts() {
+        const timeValue = filterTime.value;
+        const searchText = searchInput.value.trim().toLowerCase();
+
+        posts.forEach(post => {
+          const dateStr = post.getAttribute('data-date');
+          const daysDiff = daysSince(dateStr);
+
+          // Verifica filtro de tempo
+          let showByTime = false;
+          switch (timeValue) {
+            case '30days':
+              showByTime = daysDiff <= 30;
+              break;
+            case '6months':
+              showByTime = daysDiff <= 183; // ~6 meses
+              break;
+            case '1year':
+              showByTime = daysDiff <= 365;
+              break;
+            default:
+              showByTime = true; // 'all'
+          }
+
+          // Verifica filtro de texto (pesquisa)
+          const textContent = (post.textContent || '').toLowerCase();
+          const showBySearch = textContent.includes(searchText);
+
+          // Mostrar se passar ambos filtros
+          if (showByTime && showBySearch) {
+            post.style.display = '';
+          } else {
+            post.style.display = 'none';
+          }
+        });
+      }
+
+      filterTime.addEventListener('change', filterPosts);
+      searchInput.addEventListener('input', filterPosts);
+
+      // Inicializa filtro na carga da página
+      filterPosts();
+    })();
+  </script>
+
+</body>
+</html>
